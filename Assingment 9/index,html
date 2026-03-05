@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <h1 class="text-center">Cafe Menu</h1>
+    <div class="flex flex-wrap gap-[10px]">
+        <div class="basis-[250px] grow-[0] shrink-[0] p-[20px] bg-white-500 border border-solid text-center  ">Burger</div>
+        <div class="basis-[250px] grow-[0] shrink-[0] p-[20px] bg-white-500 border border-solid text-center">Pizza</div>
+        <div class="basis-[250px] grow-[0] shrink-[0] p-[20px] bg-white-500 border border-solid text-center">Fries</div>
+        <div class="basis-[250px] grow-[0] shrink-[0] p-[20px] bg-white-500 border border-solid text-center">Sandwich</div>
+        <div class="basis-[250px] grow-[0] shrink-[0] p-[20px] bg-white-500 border border-solid text-center">Pasta</div>
+        <div class="basis-[250px] grow-[0] shrink-[0] p-[20px] bg-white-500 border border-solid text-center">Wrap</div>
+        <div class="basis-[250px] grow-[0] shrink-[0] p-[20px] bg-white-500 border border-solid text-center">Shawarma</div>
+        <div class="basis-[250px] grow-[0] shrink-[0] p-[20px] bg-white-500 border border-solid text-center">Hot Dog</div>
+    </div>
+</body>
+
+</html>
